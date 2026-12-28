@@ -1,0 +1,13 @@
+name: Artefato
+on:
+  workflow_dispatch:
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo relatorio > relatorio.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: relatorio
+          path: relatorio.txt
+          retention-days: 2
