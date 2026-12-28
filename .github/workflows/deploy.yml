@@ -1,0 +1,9 @@
+name: Deploy com aprovacao
+on:
+  workflow_dispatch:
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: producao
+    steps:
+      - run: echo publicado
